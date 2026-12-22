@@ -90,5 +90,5 @@ Currently pursuing a master's in cybersecurity in Malta. Working across macOS an
 
 <div align="center">
   <sub>DESIGN WITH INTENT · BUILD WITH CARE · SHIP WHAT MATTERS</sub><br />
-  <sub><a href="https://github.com/ref0s/ref0s">Source for this README ↗</a></sub>
+  <sub><a href="https://abdulrauf-ref.netlify.app/">Portifolio ↗</a></sub>
 </div>
